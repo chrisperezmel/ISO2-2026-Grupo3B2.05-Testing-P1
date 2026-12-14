@@ -30,9 +30,9 @@ Proyecto Maven organizado bajo el paquete `esi.uclm.iso2.aparcamiento` con las c
 
 | Paso | Descripción | Pareja |
 |---|---|---|
-| 1 | Implementación del programa | *(Por confirmar en la documentación de P1)* |
-| 2 | Ejercicio teórico (casos de prueba) | *(Por confirmar en la documentación de P1)* |
-| 3 | Implementación de las pruebas JUnit | *(Por confirmar en la documentación de P1)* |
+| 1 | Implementación del programa | Samuel y Miguel Ángel |
+| 2 | Ejercicio teórico (casos de prueba) | Irene y Christian |
+| 3 | Implementación de las pruebas JUnit | Álvaro y Zhibin |
 
 ## Pruebas JUnit del Problema 1 (cálculo de tarifas de aparcamiento), implementadas a partir de los criterios y casos de prueba. Código en la rama `hotfix/pruebas-junit`.
 
