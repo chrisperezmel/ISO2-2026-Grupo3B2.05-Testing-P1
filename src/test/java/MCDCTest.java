@@ -1,5 +1,8 @@
 import static org.junit.jupiter.api.Assertions.*;
 
+import esi.uclm.iso2.aparcamiento.dominio.CalculadoraTarifa;
+import esi.uclm.iso2.aparcamiento.excepciones.HorasIncoherentesException;
+import esi.uclm.iso2.aparcamiento.excepciones.ValorNuloException;
 import java.time.LocalDateTime;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
