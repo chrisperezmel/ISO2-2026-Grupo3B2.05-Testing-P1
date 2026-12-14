@@ -1,0 +1,7 @@
+caso,entradaValida,salidaValida,minutos,resultadoEsperado
+CP1,false,true,0,ValorNuloException
+CP2,true,false,0,ValorNuloException
+CP3,true,true,-1,HorasIncoherentesException
+CP4,true,true,30,0.00
+CP5,true,true,431,20.00
+CP6,true,true,1441,20.05
